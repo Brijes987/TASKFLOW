@@ -1,0 +1,3 @@
+-- This file is intentionally empty
+-- Seeding will be done after migrations run via the entrypoint script
+-- The actual seed data will be inserted by the application on first run
